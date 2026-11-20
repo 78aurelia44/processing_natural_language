@@ -1,0 +1,14 @@
+import os
+
+fichiers = os.listdir()
+print(fichiers)
+
+import json
+
+articles = []
+with open("stock_data_articles.jsonl", "r", encoding="utf-8") as f:
+    for ligne in f:
+        articles.append(json.loads(ligne))
+
+print(len(articles))   # nombre d'articles
+print(articles[0])     # le premier article
