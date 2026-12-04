@@ -2,3 +2,5 @@
 key.txt
 .venv/
 __pycache__/
+projet_cedh_analyse_textuel/cedh.sqlite
+z_archives/

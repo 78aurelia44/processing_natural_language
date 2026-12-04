@@ -22,7 +22,7 @@ response = client.chat.completions.create( #on envoie une conversation de deux m
          ],
 )
 
-if response.choices and response.choices[0].message.content: #le serveur renvoie une liste de choices qui ne contient qu'un seul élément par defaut: choise0 est cette réponse unique
+if response.choices and response.choices[0].message.content: #le serveur renvoie une liste de choix qui ne contient qu'un seul élément par defaut: choise0 est cette réponse unique
      print(response.choices[0].message.content) #affiche la réponse unique
 
 exit(1) #arrete tout
